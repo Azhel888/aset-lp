@@ -1,0 +1,111 @@
+{
+  "catatan": "4 VIDEO TEKNIK DASAR BROWNIES & BOLU KUKUS (8 Des 2026): tiap video = 1 teknik; resepTeknik = resep lain yang tekniknya sama (1 resep boleh di >1 video), catatanResep = bedanya singkat. Dibuat buat_video_json.py dari video.draft.json. Video & poster di GitHub Azhel888/aset-lp (link jsDelivr dikunci @commit, daftar di video_url.json).",
+  "video": [
+    {
+      "judul": "Teknik 1 · Kocok (brownies kukus)",
+      "url": "https://cdn.jsdelivr.net/gh/Azhel888/aset-lp@dedda5b626b50a74fcdefb2d4b9904762bbbec40/digilab/brownies-bolu-kukus/t01-teknik-kocok.mp4",
+      "poster": "https://cdn.jsdelivr.net/gh/Azhel888/aset-lp@dedda5b626b50a74fcdefb2d4b9904762bbbec40/digilab/brownies-bolu-kukus/t01-teknik-kocok.jpg",
+      "resep": "bk-01",
+      "durasi": "2 menit",
+      "grup": "Teknik dasar",
+      "catatan": "Kocok telur + gula + SP sampai berjejak, masukkan tepung (jangan overmix), lelehan cokelat diaduk balik sampai dasar, kukus. Plus vla keju lumer. Dipakai di 12 resep.",
+      "resepTeknik": [
+        "bk-02",
+        "bk-03",
+        "bk-04",
+        "bk-05",
+        "bk-06",
+        "bk-07",
+        "bk-08",
+        "bk-09",
+        "bk-10",
+        "bk-11",
+        "bk-12"
+      ],
+      "catatanResep": {
+        "bk-02": "Telur 3, cokelat 75 g, dikukus di loyang 16×16 selama 25 menit; tanpa vla.",
+        "bk-03": "Adonan sama dengan brownies loyang (telur 3, loyang 16×16, kukus 25 menit). Ganache-nya ada di video Topping Lumer.",
+        "bk-04": "Adonan brownies loyang (loyang 16×16, kukus 25 menit); setelah dingin oles kental manis, tabur meses & keju.",
+        "bk-05": "Telur 4 di loyang 20×20; 100 g adonan dicampur 2 sachet kental manis jadi lapisan tengah, dikukus per lapis.",
+        "bk-06": "Sama persis, ditambah oreo cincang di atas adonan dan di atas vla.",
+        "bk-07": "Cokelat diganti cokelat putih, cokelat bubuk diganti matcha; topping vla susu (lihat video Topping Lumer).",
+        "bk-08": "Isi cup alu: karamel → flan keju (kukus dulu sampai set) → adonan brownies (teknik kocok yang sama) di atasnya.",
+        "bk-09": "Teknik kocok sama tanpa lelehan cokelat; susu cair masuk bergantian dengan tepung. Vla susunya ada di video Topping Lumer.",
+        "bk-10": "Teknik kocok sama tanpa lelehan cokelat; susu masuk bergantian dengan tepung, oreo diaduk di akhir; vla keju sama dengan video.",
+        "bk-11": "Teknik kocok sama; tepung ketan hitam + santan, isian keju oles disemprot di tengah adonan, loyang tulban.",
+        "bk-12": "Teknik kocok sama tanpa lelehan cokelat; selai cokelat diisi di tengah cetakan."
+      }
+    },
+    {
+      "judul": "Teknik 2 · Cuma diaduk (cake potong)",
+      "url": "https://cdn.jsdelivr.net/gh/Azhel888/aset-lp@dedda5b626b50a74fcdefb2d4b9904762bbbec40/digilab/brownies-bolu-kukus/t02-teknik-cuma-diaduk.mp4",
+      "poster": "https://cdn.jsdelivr.net/gh/Azhel888/aset-lp@dedda5b626b50a74fcdefb2d4b9904762bbbec40/digilab/brownies-bolu-kukus/t02-teknik-cuma-diaduk.jpg",
+      "resep": "bk-13",
+      "durasi": "1,5 menit",
+      "grup": "Teknik dasar",
+      "catatan": "Tanpa mixer: telur + gula diaduk whisk, susu, tepung diayak (aduk secukupnya), minyak, langsung dikukus 30 menit. Dipakai di 8 resep.",
+      "resepTeknik": [
+        "bk-14",
+        "bk-15",
+        "bk-16",
+        "bk-17",
+        "bk-18",
+        "bk-19",
+        "bk-20"
+      ],
+      "catatanResep": {
+        "bk-14": "Tanpa cokelat bubuk, gula 110 g, terigu 170 g, + pasta pandan; topping vla susu (lihat video Topping Lumer).",
+        "bk-15": "Semua bahan cair diaduk dulu, cokelat bubuk 55 g, tanpa telur; ganache susu + agar-agar disiram setelah cake dingin.",
+        "bk-16": "Bahan kering diayak terpisah, kental manis dilarutkan air; dikukus di cetakan mini ±15 menit.",
+        "bk-17": "Cokelat bubuk dikurangi jadi 10 g + pewarna merah; topping krim keju (keju oles + kental manis, cukup diaduk).",
+        "bk-18": "Kopi bubuk instan dilarutkan di susu hangat; topping vla susu (lihat video Topping Lumer).",
+        "bk-19": "Pisang halus diaduk setelah telur & gula; selai cokelat diratakan di tengah adonan.",
+        "bk-20": "Adonan vanila dibagi 2 (pandan & cokelat), dituang selang-seling lalu diulir lidi."
+      }
+    },
+    {
+      "judul": "Teknik 3 · Bolu kukus mekar",
+      "url": "https://cdn.jsdelivr.net/gh/Azhel888/aset-lp@dedda5b626b50a74fcdefb2d4b9904762bbbec40/digilab/brownies-bolu-kukus/t03-teknik-bolu-mekar.mp4",
+      "poster": "https://cdn.jsdelivr.net/gh/Azhel888/aset-lp@dedda5b626b50a74fcdefb2d4b9904762bbbec40/digilab/brownies-bolu-kukus/t03-teknik-bolu-mekar.jpg",
+      "resep": "bk-21",
+      "durasi": "1,5 menit",
+      "grup": "Teknik dasar",
+      "catatan": "Santan pandan dimasak hangat, kuning telur dimixer pucat, santan → terigu → minyak, isi cup sampai penuh, kukus 20 menit api besar. Dipakai di 5 resep.",
+      "resepTeknik": [
+        "bk-22",
+        "bk-23",
+        "bk-24",
+        "bk-25"
+      ],
+      "catatanResep": {
+        "bk-22": "Sirup dari gula merah + santan + 3 lembar pandan (dimasak sampai gula merah larut, disaring); tanpa vanila, gula pasir 50 g.",
+        "bk-23": "Tanpa daun pandan; 25 g terigu diganti cokelat bubuk.",
+        "bk-24": "Tanpa daun pandan; adonan dibagi 3 warna lalu dituang bertumpuk ke cup.",
+        "bk-25": "Tanpa daun pandan; kopi bubuk instan dilarutkan di sirup santan."
+      }
+    },
+    {
+      "judul": "Topping Lumer · Ganache & vla susu",
+      "url": "https://cdn.jsdelivr.net/gh/Azhel888/aset-lp@dedda5b626b50a74fcdefb2d4b9904762bbbec40/digilab/brownies-bolu-kukus/t04-topping-lumer.mp4",
+      "poster": "https://cdn.jsdelivr.net/gh/Azhel888/aset-lp@dedda5b626b50a74fcdefb2d4b9904762bbbec40/digilab/brownies-bolu-kukus/t04-topping-lumer.jpg",
+      "resep": "bk-03",
+      "durasi": "2 menit",
+      "grup": "Teknik dasar",
+      "catatan": "Ganache cokelat (krim jangan sampai mendidih, kulkas min. 3 jam) dan vla susu (diaduk sampai meletup, tunggu nggak panas baru dituang). Dipakai di 6 resep.",
+      "resepTeknik": [
+        "bk-07",
+        "bk-09",
+        "bk-14",
+        "bk-15",
+        "bk-18"
+      ],
+      "catatanResep": {
+        "bk-07": "Pakai vla susu seperti di video.",
+        "bk-09": "Vla susu persis seperti di video.",
+        "bk-14": "Pakai vla susu seperti di video.",
+        "bk-15": "Ganache versi tahan suhu ruang: susu 200 ml + agar-agar ½ sdt dididihkan, lalu dituang ke cokelat 200 g + margarin.",
+        "bk-18": "Pakai vla susu seperti di video."
+      }
+    }
+  ]
+}
