@@ -1,5 +1,5 @@
 {
-  "catatan": "1 VIDEO TEKNIK DASAR untuk semua 16 resep Daifuku (24 Nov 2026, owner). resepTeknik = resep lain yang tekniknya sama, catatanResep = bedanya singkat (tampil di detail resep).",
+  "catatan": "1 VIDEO TEKNIK DASAR untuk semua 21 resep Daifuku (24 Nov 2026, owner). resepTeknik = resep lain yang tekniknya sama, catatanResep = bedanya singkat (tampil di detail resep).",
   "video": [
     {
       "judul": "Teknik dasar · Kulit, krim & cara bungkus",
@@ -8,8 +8,29 @@
       "resep": "dm-01",
       "durasi": "2,5 menit",
       "grup": "Teknik dasar",
-      "catatan": "Tonton ini dulu sebelum bikin resep apa pun: sangrai baluran, kulit ketan kukus, krim dasar, uleni, isi & rapatkan. Dipakai di semua 16 resep.",
-      "resepTeknik": ["dm-02", "dm-03", "dm-04", "dm-05", "dm-06", "dm-07", "dm-08", "dm-09", "dm-10", "dm-11", "dm-12", "dm-13", "dm-14", "dm-15", "dm-16"],
+      "catatan": "Tonton ini dulu sebelum bikin resep apa pun: sangrai baluran, kulit ketan kukus, krim dasar, uleni, isi & rapatkan. Dipakai di semua 21 resep.",
+      "resepTeknik": [
+        "dm-02",
+        "dm-03",
+        "dm-04",
+        "dm-05",
+        "dm-06",
+        "dm-07",
+        "dm-08",
+        "dm-09",
+        "dm-10",
+        "dm-11",
+        "dm-12",
+        "dm-13",
+        "dm-14",
+        "dm-15",
+        "dm-16",
+        "dm-17",
+        "dm-18",
+        "dm-19",
+        "dm-20",
+        "dm-21"
+      ],
       "catatanResep": {
         "dm-02": "Sama persis, isiannya 1 butir anggur hijau yang dilap kering; kulit diberi pewarna hijau muda.",
         "dm-03": "Krim dasar ditambah pasta pistachio, isian kunafa yang disangrai dengan mentega sampai renyah.",
@@ -25,7 +46,12 @@
         "dm-13": "Krim ditambah taro paste & cream cheese.",
         "dm-14": "Tanpa krim: isiannya pasta kacang merah (anko) yang dimasak dulu.",
         "dm-15": "Krim ditambah daging durian & cream cheese.",
-        "dm-16": "Kulitnya marshmallow cokelat yang dimasak di panci (tanpa kukus), dibalur cocoa; cara uleni hangat, bungkus & rapatkan sama dengan video."
+        "dm-16": "Kulitnya marshmallow cokelat yang dimasak di panci (tanpa kukus), dibalur cocoa; cara uleni hangat, bungkus & rapatkan sama dengan video.",
+        "dm-17": "Kulit putih tanpa pewarna; krim dasar dicampur Oreo halus dan potongan Oreo.",
+        "dm-18": "Susu untuk krim diseduh thai tea dulu lalu didinginkan; krim ditambah cream cheese.",
+        "dm-19": "Kulit diberi pasta pandan; krim gula aren dengan cream cheese, dibalur kelapa kering.",
+        "dm-20": "Krim ditambah cream cheese, selai blueberry ditaruh di tengah.",
+        "dm-21": "Kulit diberi cokelat bubuk & pewarna merah; krim cream cheese dengan cincangan cokelat putih."
       }
     }
   ]
